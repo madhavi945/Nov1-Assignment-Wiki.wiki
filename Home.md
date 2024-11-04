@@ -28,7 +28,7 @@ The app is built using Python, with an emphasis on ease of use and accessibility
 
 <p>To install and set up this Python application, follow these steps:</p>
 
-<p>1. **Clone the repository**  
+<p>1. Clone the repository**  
    Run the following command in your terminal:
    ```bash
    git clone https://github.com/your-username/your-repo-name.git </p>
@@ -46,10 +46,10 @@ Start the app by running the main script:python main.py</p>
 
 We welcome contributions from the community! Here’s how you can help:
 
-<p>1. **Fork the repository**  
+<p>1. Fork the repository**  
    Click on the "Fork" button at the top right of this repository page to create a copy of the repository in your GitHub account.</p>
 
-<p>2. **Clone your fork**  
+<p>2. Clone your fork**  
    Clone your forked repository to your local machine:
    ```bash
    git clone https://github.com/your-username/your-forked-repo.git
