@@ -73,7 +73,7 @@ Instructions for developers and contributors on how to get involved with the pro
 
 <h1># License </h1>
 
-<p> This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.</p>
+<p> This project is licensed under the MIT License - <a href="[LICENSE]">LICENSE</a>.</p>
 
 
 <p>By using this project, you agree to the terms of the MIT License, which grants rights to use, copy, modify, and distribute the software, provided the original copyright notice and permissions are retained.</p>
