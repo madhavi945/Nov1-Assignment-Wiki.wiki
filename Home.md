@@ -60,7 +60,7 @@ Instructions for developers and contributors on how to get involved with the pro
 <h1># Credits </h1>
 
 <p>Acknowledge contributors, libraries, and tools that helped in the development of the project.</p>
-<p>**Instructor**: [Michael lewis](https://github.com/dakuma)</p>
+<p>- **Instructor**: [Michael lewis](https://github.com/dakuma)</p>
 <p>- **Contributors**: lovely_class[Teammates].</p>
 <p>- **Libraries Used**:</p>
   <p>- [pandas](https://pandas.pydata.org/) for data handling.</p>
