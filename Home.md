@@ -1,4 +1,4 @@
-Welcome to My First Wiki!
+ `Welcome to My First Wiki!
 
  "A Python-based application for tracking personal finances, allowing users to monitor expenses, set budgets, and analyze spending trends."
 
@@ -9,6 +9,8 @@ Welcome to My First Wiki!
 - Financial Analysis: Provides insights into spending patterns with visualizations.
 
 The app is built using Python, with an emphasis on ease of use and accessibility. It leverages popular libraries such as `pandas` for data manipulation and `matplotlib` for data visualization.
+***
+
 
 
 # Table of contents 
@@ -71,3 +73,5 @@ Special thanks to the open-source community and those who contributed ideas and 
 ---
 
 By using this project, you agree to the terms of the MIT License, which grants rights to use, copy, modify, and distribute the software, provided the original copyright notice and permissions are retained.</p>
+
+
